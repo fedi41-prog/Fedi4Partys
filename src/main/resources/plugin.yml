@@ -1,0 +1,9 @@
+name: Fedi4Partys
+version: '1.0-SNAPSHOT'
+main: org.fedi4.fedi4Partys.Fedi4Partys
+api-version: '1.21'
+authors: [ Fedi4 ]
+commands:
+  party:
+    description: Party-commands :D
+    permission: default
